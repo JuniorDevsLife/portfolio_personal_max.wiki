@@ -10,6 +10,6 @@ Cada sección está organizada por sprint y documenta las siguientes ceremonias:
 
 A continuación, encontrarás el registro de todos los sprints realizados en el proyecto:
 
-- [Sprint 0(./Sprint-0)
+- [Sprint 0](./Sprint-0)
 - [Sprint 1](./Sprint-1)
 - [Sprint 2](./Sprint-2)
