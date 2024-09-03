@@ -25,7 +25,13 @@
   - **#TK03:** Definir requerimientos funcionales.
   - **#TK04:** Definir requerimientos no funcionales.
   - **#TK05:** Definir el esquema de branching.
-- **Estimación:** [Detalles sobre la estimación de las tareas]
+**Estimación General del Sprint:**
+- **Distribución General del Tiempo:**
+- Mayor parte del tiempo se dedicará a la creación y organización de la documentación inicial del proyecto. Una parte significativa se enfocará en la redacción de historias de usuario y la definición de los requerimientos funcionales y no funcionales. Se reservará tiempo para establecer el esquema de branching que guiará el flujo de trabajo del proyecto.
+
+**Notas:**
+- Las estimaciones son aproximadas y pueden ajustarse según las necesidades que surjan durante el sprint.
+
 
 ---
 
