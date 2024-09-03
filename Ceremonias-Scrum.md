@@ -1,3 +1,4 @@
+# Registro de Sprints
 Bienvenido al registro de sprints de nuestro proyecto. Aquí encontrarás un resumen detallado de cada sprint, incluyendo los objetivos, tareas realizadas, y las ceremonias Scrum que guían nuestro proceso de desarrollo. Este registro no solo documenta el progreso del equipo, sino que también sirve como una herramienta de aprendizaje y mejora continua, asegurando que cada sprint nos acerque más a nuestros objetivos finales.
 
 Cada sección está organizada por sprint y documenta las siguientes ceremonias:
