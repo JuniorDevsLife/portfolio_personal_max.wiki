@@ -13,4 +13,3 @@ A continuación, encontrarás el registro de todos los sprints realizados en el 
 
 - [Sprint 0](https://github.com/JuniorDevsLife/portfolio_personal_max/wiki/Sprint%E2%80%900)
 - [Sprint 1](https://github.com/JuniorDevsLife/portfolio_personal_max/wiki/Sprint%E2%80%901)
-- [Sprint 2]
