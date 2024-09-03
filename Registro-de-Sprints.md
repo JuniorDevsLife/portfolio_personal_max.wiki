@@ -6,7 +6,9 @@ Cada sección está organizada por sprint y documenta las siguientes ceremonias:
 - **Sprint Review:** Resultados obtenidos y feedback del cliente.
 - **Sprint Retrospective:** Reflexiones sobre el proceso y acciones para mejorar en el siguiente sprint.
 
-# SPRINTS
+***
+
+
  - [Sprint 0](./Registro-Sprints/Sprint-0)
  - [Sprint 1](./Registro-Sprints/Sprint-1)
  - [Sprint 2](./Registro-Sprints/Sprint-2)
