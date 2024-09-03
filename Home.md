@@ -4,7 +4,7 @@
 Somos estudiantes del ISPC cursando la Tecnicatura en Desarrollo web y aplicaciones digitales.
 En este Proyecto participaremos en el desarrollo de una app móvil que pertenece al rubro de servicios de entrenamiento personalizado, correspondiente al segundo semestre del segundo año de la tecnicatura.
 
-​​## 🛠️​ Team
+## ​ 🛠️​ Team
 * [Matías Gonzalez](https://github.com/MatiasGonzalez1)
 * [Axel Esteban Bazan](https://github.com/AxelBazan98)
 * [Rocío Ávila](https://github.com/rocioAvila)
