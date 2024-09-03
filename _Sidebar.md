@@ -1,4 +1,4 @@
 - [Home](./Home)
 - [Registro de Sprints](./Registro-de-Sprints)
   - [Sprint 0](https://github.com/JuniorDevsLife/portfolio_personal_max/wiki/Sprint%E2%80%900)
-  - [Sprint 1](./Sprint-1)
+  - [Sprint 1](https://github.com/JuniorDevsLife/portfolio_personal_max/wiki/Sprint%E2%80%901)
