@@ -1,5 +1,3 @@
-# Sprint 0
-
 **Cierre:** 29/08/2024
 
 ## Objetivo del Sprint
