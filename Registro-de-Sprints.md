@@ -3,7 +3,11 @@
 **Cierre:** 29/08/2024
 
 ## Objetivo del Sprint
-- Construir la documentación inicial del proyecto, incluyendo la especificación de requerimientos y la definición del esquema de branching.
+- Análisis y Diseño del Proyecto de software a llevarse a cabo.
+- Definir requerimientos Funcionales y No Funcionales para la app a desarrollar (IEEE830). 
+- Plantear Historias de Usuarios.
+- Definir tareas dependientes de las Historias de Usuario.
+- Definir esquema de branching a utilizar (main, develop y release).
 
 ## Ceremonias Scrum
 
