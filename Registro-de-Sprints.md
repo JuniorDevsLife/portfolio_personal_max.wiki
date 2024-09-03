@@ -52,7 +52,6 @@
   - Historias de usuario iniciales (#US) redactadas.
   - Tareas dependientes de las historias de usuario (#TK) definidas.
   - Esquema de branching establecido (main - develop - release).
-- **Feedback:** [Resumen del feedback recibido]
 
 ---
 
