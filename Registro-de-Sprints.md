@@ -1,4 +1,4 @@
-# Sprint 0:
+# SPRINT 0
 
 **Cierre:** 29/08/2024
 
