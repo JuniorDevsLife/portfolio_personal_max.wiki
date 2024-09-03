@@ -67,4 +67,3 @@
 - **Acciones para el próximo Sprint:**
   - Refinar el proceso de revisión de documentos para asegurar la calidad desde el inicio.
 
-[Volver al Registro de Sprints](./Registro-de-Sprints.md)
